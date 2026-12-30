@@ -13,6 +13,7 @@ load_dotenv()
 # tavily = TavilyClient()
 tavily = TavilySearch()
 
+
 # @tool
 # def search_web(query: str) -> str:
 #     """tool that searches over internet.
